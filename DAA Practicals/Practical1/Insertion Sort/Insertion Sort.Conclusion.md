@@ -1,0 +1,1 @@
+Insertion Sort takes one element at a time and inserts it into its correct position in the sorted portion of the array.

@@ -1,0 +1,1 @@
+DFS explores a graph deeply along one path before backtracking. It uses recursion or a stack to visit vertices.

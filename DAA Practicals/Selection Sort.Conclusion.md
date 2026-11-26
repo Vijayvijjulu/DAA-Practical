@@ -1,0 +1,1 @@
+Selection Sort repeatedly finds the smallest element from the unsorted part and places it in its correct position.

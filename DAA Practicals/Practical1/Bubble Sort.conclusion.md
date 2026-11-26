@@ -1,0 +1,1 @@
+Bubble Sort compares adjacent elements and swaps them when they are in the wrong order until the array is sorted.

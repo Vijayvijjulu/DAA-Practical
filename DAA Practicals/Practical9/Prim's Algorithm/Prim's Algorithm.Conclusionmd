@@ -1,0 +1,1 @@
+Prim's Algorithm finds the Minimum Spanning Tree by repeatedly selecting the minimum-weight edge connecting a visited vertex to an unvisited vertex.

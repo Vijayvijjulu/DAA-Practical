@@ -1,0 +1,1 @@
+Recursive Factorial calculates the factorial of a number by calling the same function repeatedly until the base condition is reached.
